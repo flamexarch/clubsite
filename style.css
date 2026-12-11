@@ -1,0 +1,118 @@
+:root {
+    /* hc palette */
+    --hc-red: #ec3750;
+    --hc-orange: #ff8c37;
+    --hc-green: #33d6a6;
+    --hc-cyan: #5bc0de;
+
+
+    --hc-bg: #17171d;
+    --hc-surface: #252429;
+    --hc-text: #ffffff;
+    --hc-muted: #afbbc5;
+    --hc-border: #3a3a44;
+    --hc-accent: var(--hc-red);
+
+    --hc-font: "Phantom Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --hc-radius: 12px;
+    --hc-max-width: 880px;
+}
+
+/* light theme */
+
+:root [data-theme="light"] {
+    --hc-bg: #ffffff;
+    --hc-surface: #f9fafc;
+    --hc-text: #1f2d3d;
+    --hc-muted: #8492a6;
+    --hc-border: #e0e6ed;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--hc-bg);
+    color: var(--hc-text);
+    font-family: var(--hc-font);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--hc-cyan);
+    text-underline-offset: 3px;
+}
+a:hover {
+    color: var(--hc-orange);
+}
+
+.container {
+    max-width: var(--hc-max-width);
+    margin: 0 auto;
+    padding: 6rem 1.5rem;
+}
+
+.eyebrow {
+    color: var(--hc-green);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    margin: 0 0 0.75rem;
+}
+
+h1 {
+    font-size: clamp(2.25rem, 6vw, 3.75rem);
+    line-height: 1.1;
+    margin: 0 0 1.25rem;
+}
+
+.accent {
+    color: var(--hc-accent);
+}
+
+.lead {
+    font-size: 1.2rem;
+    color: var(--hc-muted);
+    max-width: 60ch;
+    margin: 0 0 3rem;
+}
+
+
+.details {
+    background: var(--hc-surface);
+    border: 1px solid var(--hc-border);
+    border-radius: var(--hc-radius);
+    padding: 1.5rem;
+}
+
+.details dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.75rem 1.5rem;
+    margin:0;
+}
+
+.details dt {
+    color: var(--hc-muted);
+    font-weight: 700;
+}
+
+.details dd {
+    margin: 0;
+}
+
+@media (max-width: 560px){
+    .details dl {
+        grid-template-columns: 1fr;
+        gap: 0.25rem;
+    }
+
+    .details dd {
+        margin-bottom: 0.75rem;
+    }
+}
